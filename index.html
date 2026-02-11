@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News IA - Brief</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        .updated {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+        .news-item {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.2s;
+        }
+        .news-item:hover { transform: translateX(5px); }
+        .news-item h2 {
+            font-size: 1.2rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+        .news-item p {
+            color: #b0b0b0;
+            margin-bottom: 15px;
+        }
+        .news-item a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .news-item a:hover { text-decoration: underline; }
+        .empty {
+            text-align: center;
+            color: #666;
+            padding: 60px 20px;
+        }
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 News IA</h1>
+        <p class="updated" id="updated">Chargement...</p>
+        <div id="news-container">
+            <div class="loading">Chargement des actualités...</div>
+        </div>
+    </div>
+
+    <script>
+        async function loadNews() {
+            try {
+                const response = await fetch('news.json');
+                const data = await response.json();
+                
+                document.getElementById('updated').textContent = 
+                    'Dernière mise à jour : ' + new Date(data.updated).toLocaleString('fr-FR');
+                
+                const container = document.getElementById('news-container');
+                
+                if (!data.news || data.news.length === 0) {
+                    container.innerHTML = '<div class="empty">Aucune actualité pour le moment.</div>';
+                    return;
+                }
+                
+                container.innerHTML = data.news.map(item => `
+                    <div class="news-item">
+                        <h2>${item.emoji || '📰'} ${item.title}</h2>
+                        <p>${item.summary}</p>
+                        <a href="${item.url}" target="_blank">Lire l'article →</a>
+                    </div>
+                `).join('');
+                
+            } catch (error) {
+                document.getElementById('news-container').innerHTML = 
+                    '<div class="empty">Erreur de chargement. Réessayez plus tard.</div>';
+            }
+        }
+        
+        loadNews();
+    </script>
+</body>
+</html>

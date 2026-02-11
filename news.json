@@ -1,0 +1,41 @@
+{
+  "updated": "2026-02-11T18:30:00Z",
+  "news": [
+    {
+      "emoji": "🤖",
+      "title": "OpenAI dissout son équipe 'Mission Alignment'",
+      "summary": "L'équipe chargée de s'assurer que l'AGI profite à l'humanité a été dissoute, ses membres réaffectés. Joshua Achiam devient chief futurist.",
+      "url": "https://www.platformer.news/openai-mission-alignment-team-joshua-achiam/"
+    },
+    {
+      "emoji": "📝",
+      "title": "YouTube Music lance des playlists IA",
+      "summary": "Les abonnés Premium peuvent créer des playlists personnalisées via descriptions vocales ou textuelles.",
+      "url": "https://www.theverge.com/news/876031/youtube-music-ai-playlists"
+    },
+    {
+      "emoji": "⚖️",
+      "title": "Projet de loi américain sur le copyright IA",
+      "summary": "Le 'CLEAR Act' obligera les entreprises tech à déclarer l'utilisation de contenus protégés pour l'entraînement.",
+      "url": "https://www.schiff.senate.gov/wp-content/uploads/2026/02/CLEAR-Act-Text.pdf"
+    },
+    {
+      "emoji": "🔒",
+      "title": "L'Inde impose le retrait des deepfakes en 3 heures",
+      "summary": "Nouveau mandat pour réseaux sociaux : suppression sous 3h des deepfakes signalés.",
+      "url": "https://techcrunch.com/2026/02/10/india-orders-social-media-platforms-to-take-down-deepfakes-faster/"
+    },
+    {
+      "emoji": "🇪🇺",
+      "title": "L'UE force Meta à rouvrir WhatsApp aux IA concurrentes",
+      "summary": "La Commission européenne exige le retour de ChatGPT et Copilot sur WhatsApp.",
+      "url": "https://www.theverge.com/news/876866/eu-meta-whatsapp-ai-antitrust"
+    },
+    {
+      "emoji": "📺",
+      "title": "OpenAI et Anthropic se disputent lors du Super Bowl",
+      "summary": "Guerre de pubs : OpenAI pour Codex, Anthropic modifie sa pub au dernier moment.",
+      "url": "https://www.theverge.com/news"
+    }
+  ]
+}
