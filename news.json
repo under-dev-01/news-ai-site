@@ -1,41 +1,35 @@
 {
-  "updated": "2026-02-11T18:30:00Z",
+  "updated": "2026-02-11T19:44:00Z",
   "news": [
     {
+      "emoji": "⚡",
+      "title": "OpenAI disbands its Mission Alignment team",
+      "summary": "OpenAI a dissous son équipe dédiée à l'alignement AGI, chargée de s'assurer que l'intelligence artificielle générale profite à toute l'humanité. Les membres ont été réaffectés et Joshua Achiam devient le nouveau 'chief futurist'.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence"
+    },
+    {
+      "emoji": "🚨",
+      "title": "Claude Code aurait été 'simplifié' (dumbed down)",
+      "summary": "Des développeurs rapportent que Claude Code, l'assistant de coding d'Anthropic, subirait une dégradation de ses capacités. L'outil semble moins performant sur les tâches complexes de programmation.",
+      "url": "https://symmetrybreak.ing/post/claude-code-is-being-dumbed-down/"
+    },
+    {
       "emoji": "🤖",
-      "title": "OpenAI dissout son équipe 'Mission Alignment'",
-      "summary": "L'équipe chargée de s'assurer que l'AGI profite à l'humanité a été dissoute, ses membres réaffectés. Joshua Achiam devient chief futurist.",
-      "url": "https://www.platformer.news/openai-mission-alignment-team-joshua-achiam/"
+      "title": "GLM-5: De 'Vibe Coding' à l'ingénierie agentique",
+      "summary": "Zhipu AI dévoile GLM-5, son nouveau modèle qui évolue du simple 'vibe coding' vers une véritable ingénierie agentique. Le modèle promet des capacités avancées de planification et d'exécution autonome.",
+      "url": "https://z.ai"
     },
     {
-      "emoji": "📝",
-      "title": "YouTube Music lance des playlists IA",
-      "summary": "Les abonnés Premium peuvent créer des playlists personnalisées via descriptions vocales ou textuelles.",
-      "url": "https://www.theverge.com/news/876031/youtube-music-ai-playlists"
+      "emoji": "💰",
+      "title": "Ex-chercheuse OpenAI critique l'arrivée des publicités dans ChatGPT",
+      "summary": "Zoë Hitzig, chercheuse partie cette semaine, exprime dans le New York Times ses 'profondes réserves' sur la monétisation publicitaire de ChatGPT, craignant une manipulation des utilisateurs en tant que consommateurs.",
+      "url": "https://www.nytimes.com/"
     },
     {
-      "emoji": "⚖️",
-      "title": "Projet de loi américain sur le copyright IA",
-      "summary": "Le 'CLEAR Act' obligera les entreprises tech à déclarer l'utilisation de contenus protégés pour l'entraînement.",
-      "url": "https://www.schiff.senate.gov/wp-content/uploads/2026/02/CLEAR-Act-Text.pdf"
-    },
-    {
-      "emoji": "🔒",
-      "title": "L'Inde impose le retrait des deepfakes en 3 heures",
-      "summary": "Nouveau mandat pour réseaux sociaux : suppression sous 3h des deepfakes signalés.",
-      "url": "https://techcrunch.com/2026/02/10/india-orders-social-media-platforms-to-take-down-deepfakes-faster/"
-    },
-    {
-      "emoji": "🇪🇺",
-      "title": "L'UE force Meta à rouvrir WhatsApp aux IA concurrentes",
-      "summary": "La Commission européenne exige le retour de ChatGPT et Copilot sur WhatsApp.",
-      "url": "https://www.theverge.com/news/876866/eu-meta-whatsapp-ai-antitrust"
-    },
-    {
-      "emoji": "📺",
-      "title": "OpenAI et Anthropic se disputent lors du Super Bowl",
-      "summary": "Guerre de pubs : OpenAI pour Codex, Anthropic modifie sa pub au dernier moment.",
-      "url": "https://www.theverge.com/news"
+      "emoji": "🏙️",
+      "title": "Des agents IA jouent à SimCity via une API REST",
+      "summary": "Un développeur a créé un système où des agents IA contrôlent et jouent à SimCity à travers une API REST. La démo montre comment les agents peuvent interagir avec des environnements de simulation complexes.",
+      "url": "https://hallucinatingsplines.com/"
     }
   ]
 }
